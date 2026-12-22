@@ -1,0 +1,4 @@
+anthropic>=2.24
+duckdb>=1.1
+matplotlib>=3.8
+pytest>=8
